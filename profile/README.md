@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="brand.png" alt="TDM Research — understanding structured decisions" width="100%">
+  <img src="tdm-research-banner.png" alt="TDM Research — understanding structured decisions" width="100%">
 </div>
 
 # TDM Research
